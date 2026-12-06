@@ -1,0 +1,9 @@
+{
+  "additionalFiles": "",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "",
+  "fqbn": "esp32:esp32:esp32s3:USBMode=default,PSRAM=opi",
+  "hardwareFolders": "C:\\Users\\22693\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0,C:\\Users\\22693\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0",
+  "otherLibrariesFolders": "C:\\Users\\22693\\Documents\\Arduino\\libraries",
+  "sketchLocation": "E:\\esp32\\usb_hid_kb"
+}
