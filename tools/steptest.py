@@ -2,6 +2,7 @@
 用法: uv run tools/steptest.py
 """
 # /// script
+#你好
 # requires-python = ">=3.9"
 # dependencies = ["pyserial>=3.5"]
 # ///
